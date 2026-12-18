@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Expense Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Expense Management System</h1>
+        <p>Manage Your Daily Expenses</p>
+
+        <div class="summary">
+            <h3>Total Expenses</h3>
+            <h2 id="total">₹0.00</h2>
+        </div>
+
+        <div class="form-box">
+
+            <h2>Add Expense</h2>
+
+            <form id="expenseForm">
+
+                <label>Expense Name</label>
+                <input type="text" id="expenseName"
+                       placeholder="Enter expense name">
+
+                <label>Amount</label>
+                <input type="number" id="amount"
+                       placeholder="Enter amount">
+
+                <label>Category</label>
+                <select id="category">
+                    <option value="">Select Category</option>
+                    <option>Food</option>
+                    <option>Travel</option>
+                    <option>Shopping</option>
+                    <option>Education</option>
+                    <option>Other</option>
+                </select>
+
+                <label>Date</label>
+                <input type="date" id="date">
+
+                <label>Payment Mode</label>
+                <select id="payment">
+                    <option value="">Select Payment Mode</option>
+                    <option>Cash</option>
+                    <option>UPI</option>
+                    <option>Card</option>
+                </select>
+
+                <button type="submit" id="submitBtn">
+                    Add Expense
+                </button>
+
+            </form>
+
+            <p id="message"></p>
+
+        </div>
+
+        <div class="table-box">
+
+            <h2>Expense History</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Amount</th>
+                        <th>Category</th>
+                        <th>Date</th>
+                        <th>Payment</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody id="expenseList"></tbody>
+            </table>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
